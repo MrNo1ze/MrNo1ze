@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:37:37+00:00",
+  "generated_at": "2026-12-19T09:14:09+00:00",
   "total": 14,
   "archived": 5,
   "forks": 0,
@@ -8,11 +8,11 @@
   "coverage_verified": false,
   "languages": {
     "Go": {
-      "bytes": 9864245,
+      "bytes": 9867538,
       "repositories": 6
     },
     "Python": {
-      "bytes": 4801080,
+      "bytes": 4822619,
       "repositories": 6
     },
     "TypeScript": {
@@ -31,13 +31,13 @@
       "bytes": 807600,
       "repositories": 1
     },
+    "Shell": {
+      "bytes": 560138,
+      "repositories": 10
+    },
     "CSS": {
       "bytes": 550484,
       "repositories": 4
-    },
-    "Shell": {
-      "bytes": 544278,
-      "repositories": 10
     },
     "PLpgSQL": {
       "bytes": 81662,
@@ -60,7 +60,7 @@
       "repositories": 1
     },
     "Dockerfile": {
-      "bytes": 45100,
+      "bytes": 45238,
       "repositories": 9
     },
     "CMake": {
