@@ -32,7 +32,7 @@
 
 <p align="center">
   <img
-    src="./assets/private-stats.svg?v=fd055616ff7f56c6"
+    src="./assets/private-stats.svg?v=0072e96c11217320"
     width="100%"
     alt="Приватные репозитории: языки, объём кода и push за 30 дней"
   />
