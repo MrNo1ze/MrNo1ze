@@ -1,6 +1,6 @@
 <svg width="840" height="962" viewBox="0 0 840 962" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
   <title id="title">Приватные репозитории · 14 репо · 22 языков</title>
-  <desc id="description">Срез GitHub Linguist по байтам. Архивы включены. Репозиториев с push за 30 дней: 7. Расчёт 24.12.2026 13:24:32 МСК. Названия репозиториев не публикуются.</desc>
+  <desc id="description">Срез GitHub Linguist по байтам. Архивы включены. Репозиториев с push за 30 дней: 7. Расчёт 25.12.2026 13:34:14 МСК. Названия репозиториев не публикуются.</desc>
   <defs>
     <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1b1e2d"/><stop offset="1" stop-color="#131720"/></linearGradient>
     <linearGradient id="accent"><stop stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
@@ -21,8 +21,8 @@
   <rect x="28" y="22" width="40" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="78" y="27" class="eyebrow">GITHUB / MRNO1ZE</text>
   <text x="28" y="60" class="heading">Приватные репозитории</text>
-  <text x="812" y="27" text-anchor="end" class="muted">Расчёт · 24.12.2026</text>
-  <text x="812" y="55" text-anchor="end" class="activity">13:24:32 МСК</text>
+  <text x="812" y="27" text-anchor="end" class="muted">Расчёт · 25.12.2026</text>
+  <text x="812" y="55" text-anchor="end" class="activity">13:34:14 МСК</text>
   <g transform="translate(28 84)">
     <rect width="256" height="100" rx="12" fill="#1c2030" stroke="#30374e"/>
     <text x="16" y="24" class="eyebrow">РЕПОЗИТОРИИ</text>
@@ -32,8 +32,8 @@
   <g transform="translate(292 84)">
     <rect width="256" height="100" rx="12" fill="#1c2030" stroke="#30374e"/>
     <text x="16" y="24" class="eyebrow">ОБЪЁМ КОДА</text>
-    <text x="16" y="61" class="value">23.05 MiB</text>
-    <text x="16" y="84" class="muted">24 168 651 байт</text>
+    <text x="16" y="61" class="value">23.25 MiB</text>
+    <text x="16" y="84" class="muted">24 376 628 байт</text>
   </g>
   <g transform="translate(556 84)">
     <rect width="256" height="100" rx="12" fill="#1c2030" stroke="#30374e"/>
@@ -45,109 +45,109 @@
   <text x="46" y="210" class="activity">Репо с push за 30 дней: 7 / 14</text>
   <text x="812" y="210" class="muted" text-anchor="end">Архивы включены</text>
   <g clip-path="url(#bar)">
-    <rect x="28.0000" y="224" width="330.1462" height="40" fill="#7dcfff" stroke="#131720" stroke-width="2"><title>Go · 42.11%</title></rect>
-    <rect x="358.1462" y="224" width="159.4563" height="40" fill="#9ece6a" stroke="#131720" stroke-width="2"><title>Python · 20.34%</title></rect>
-    <rect x="517.6025" y="224" width="91.3999" height="40" fill="#7aa2f7" stroke="#131720" stroke-width="2"><title>TypeScript · 11.66%</title></rect>
-    <rect x="609.0023" y="224" width="78.9602" height="40" fill="#e0af68" stroke="#131720" stroke-width="2"><title>JavaScript · 10.07%</title></rect>
-    <rect x="687.9626" y="224" width="46.4362" height="40" fill="#f7768e" stroke="#131720" stroke-width="2"><title>HTML · 5.92%</title></rect>
-    <rect x="734.3988" y="224" width="77.6012" height="40" fill="#b4bed5" stroke="#131720" stroke-width="2"><title>Ещё 17 · 9.90%</title></rect>
+    <rect x="28.0000" y="224" width="329.3524" height="40" fill="#7dcfff" stroke="#131720" stroke-width="2"><title>Go · 42.01%</title></rect>
+    <rect x="357.3524" y="224" width="158.1246" height="40" fill="#9ece6a" stroke="#131720" stroke-width="2"><title>Python · 20.17%</title></rect>
+    <rect x="515.4770" y="224" width="91.8611" height="40" fill="#7aa2f7" stroke="#131720" stroke-width="2"><title>TypeScript · 11.72%</title></rect>
+    <rect x="607.3381" y="224" width="82.2731" height="40" fill="#e0af68" stroke="#131720" stroke-width="2"><title>JavaScript · 10.49%</title></rect>
+    <rect x="689.6112" y="224" width="46.0401" height="40" fill="#f7768e" stroke="#131720" stroke-width="2"><title>HTML · 5.87%</title></rect>
+    <rect x="735.6513" y="224" width="76.3487" height="40" fill="#b4bed5" stroke="#131720" stroke-width="2"><title>Ещё 17 · 9.74%</title></rect>
   </g>
-  <text x="193.0731" y="240" text-anchor="middle" class="bar-label">Go</text>
-  <text x="193.0731" y="255" text-anchor="middle" class="bar-label">42.11%</text>
-  <text x="437.8743" y="240" text-anchor="middle" class="bar-label">Python</text>
-  <text x="437.8743" y="255" text-anchor="middle" class="bar-label">20.34%</text>
-  <text x="563.3024" y="240" text-anchor="middle" class="bar-label">TypeScript</text>
-  <text x="563.3024" y="255" text-anchor="middle" class="bar-label">11.66%</text>
-  <text x="648.4825" y="240" text-anchor="middle" class="bar-label">JavaScript</text>
-  <text x="648.4825" y="255" text-anchor="middle" class="bar-label">10.07%</text>
-  <text x="711.1807" y="240" text-anchor="middle" class="bar-label">HTML</text>
-  <text x="711.1807" y="255" text-anchor="middle" class="bar-label">5.92%</text>
-  <text x="773.1994" y="240" text-anchor="middle" class="bar-label">Ещё 17</text>
-  <text x="773.1994" y="255" text-anchor="middle" class="bar-label">9.90%</text>
+  <text x="192.6762" y="240" text-anchor="middle" class="bar-label">Go</text>
+  <text x="192.6762" y="255" text-anchor="middle" class="bar-label">42.01%</text>
+  <text x="436.4147" y="240" text-anchor="middle" class="bar-label">Python</text>
+  <text x="436.4147" y="255" text-anchor="middle" class="bar-label">20.17%</text>
+  <text x="561.4076" y="240" text-anchor="middle" class="bar-label">TypeScript</text>
+  <text x="561.4076" y="255" text-anchor="middle" class="bar-label">11.72%</text>
+  <text x="648.4747" y="240" text-anchor="middle" class="bar-label">JavaScript</text>
+  <text x="648.4747" y="255" text-anchor="middle" class="bar-label">10.49%</text>
+  <text x="712.6313" y="240" text-anchor="middle" class="bar-label">HTML</text>
+  <text x="712.6313" y="255" text-anchor="middle" class="bar-label">5.87%</text>
+  <text x="773.8256" y="240" text-anchor="middle" class="bar-label">Ещё 17</text>
+  <text x="773.8256" y="255" text-anchor="middle" class="bar-label">9.74%</text>
   <text x="28" y="304" class="eyebrow">ЯЗЫК / ОБЪЁМ / РЕПО</text>
   <text x="404" y="304" class="eyebrow" text-anchor="end">ДОЛЯ</text>
   <text x="436" y="304" class="eyebrow">ЯЗЫК / ОБЪЁМ / РЕПО</text>
   <text x="812" y="304" class="eyebrow" text-anchor="end">ДОЛЯ</text>
   <g transform="translate(28 320)">
-    <title>Go: 10,177,536 B; репозиториев: 6</title>
+    <title>Go: 10,240,434 B; репозиториев: 6</title>
     <circle cx="5" cy="10" r="4" fill="#7dcfff"/>
     <text x="18" y="15" class="language">Go</text>
-    <text x="376" y="15" class="percent" text-anchor="end">42.11%</text>
-    <text x="18" y="35" class="muted">9.71 MiB · репо: 6</text>
+    <text x="376" y="15" class="percent" text-anchor="end">42.01%</text>
+    <text x="18" y="35" class="muted">9.77 MiB · репо: 6</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="150.7555" height="2" rx="1" fill="#7dcfff"/>
+    <rect x="18" y="43" width="150.3930" height="2" rx="1" fill="#7dcfff"/>
   </g>
   <g transform="translate(28 372)">
-    <title>Python: 4,915,616 B; репозиториев: 6</title>
+    <title>Python: 4,916,512 B; репозиториев: 6</title>
     <circle cx="5" cy="10" r="4" fill="#9ece6a"/>
     <text x="18" y="15" class="language">Python</text>
-    <text x="376" y="15" class="percent" text-anchor="end">20.34%</text>
+    <text x="376" y="15" class="percent" text-anchor="end">20.17%</text>
     <text x="18" y="35" class="muted">4.69 MiB · репо: 6</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="72.8129" height="2" rx="1" fill="#9ece6a"/>
+    <rect x="18" y="43" width="72.2049" height="2" rx="1" fill="#9ece6a"/>
   </g>
   <g transform="translate(28 424)">
-    <title>TypeScript: 2,817,617 B; репозиториев: 4</title>
+    <title>TypeScript: 2,856,204 B; репозиториев: 4</title>
     <circle cx="5" cy="10" r="4" fill="#7aa2f7"/>
     <text x="18" y="15" class="language">TypeScript</text>
-    <text x="376" y="15" class="percent" text-anchor="end">11.66%</text>
-    <text x="18" y="35" class="muted">2.69 MiB · репо: 4</text>
+    <text x="376" y="15" class="percent" text-anchor="end">11.72%</text>
+    <text x="18" y="35" class="muted">2.72 MiB · репо: 4</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="41.7362" height="2" rx="1" fill="#7aa2f7"/>
+    <rect x="18" y="43" width="41.9468" height="2" rx="1" fill="#7aa2f7"/>
   </g>
   <g transform="translate(28 476)">
-    <title>JavaScript: 2,434,136 B; репозиториев: 9</title>
+    <title>JavaScript: 2,558,088 B; репозиториев: 9</title>
     <circle cx="5" cy="10" r="4" fill="#e0af68"/>
     <text x="18" y="15" class="language">JavaScript</text>
-    <text x="376" y="15" class="percent" text-anchor="end">10.07%</text>
-    <text x="18" y="35" class="muted">2.32 MiB · репо: 9</text>
+    <text x="376" y="15" class="percent" text-anchor="end">10.49%</text>
+    <text x="18" y="35" class="muted">2.44 MiB · репо: 9</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="36.0558" height="2" rx="1" fill="#e0af68"/>
+    <rect x="18" y="43" width="37.5686" height="2" rx="1" fill="#e0af68"/>
   </g>
   <g transform="translate(28 528)">
     <title>HTML: 1,431,507 B; репозиториев: 8</title>
     <circle cx="5" cy="10" r="4" fill="#f7768e"/>
     <text x="18" y="15" class="language">HTML</text>
-    <text x="376" y="15" class="percent" text-anchor="end">5.92%</text>
+    <text x="376" y="15" class="percent" text-anchor="end">5.87%</text>
     <text x="18" y="35" class="muted">1.37 MiB · репо: 8</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="21.2043" height="2" rx="1" fill="#f7768e"/>
+    <rect x="18" y="43" width="21.0234" height="2" rx="1" fill="#f7768e"/>
   </g>
   <g transform="translate(28 580)">
     <title>Dart: 807,600 B; репозиториев: 1</title>
     <circle cx="5" cy="10" r="4" fill="#bb9af7"/>
     <text x="18" y="15" class="language">Dart</text>
-    <text x="376" y="15" class="percent" text-anchor="end">3.34%</text>
+    <text x="376" y="15" class="percent" text-anchor="end">3.31%</text>
     <text x="18" y="35" class="muted">788.67 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="11.9626" height="2" rx="1" fill="#bb9af7"/>
+    <rect x="18" y="43" width="11.8606" height="2" rx="1" fill="#bb9af7"/>
   </g>
   <g transform="translate(28 632)">
-    <title>Shell: 602,513 B; репозиториев: 11</title>
+    <title>Shell: 603,435 B; репозиториев: 11</title>
     <circle cx="5" cy="10" r="4" fill="#89ddff"/>
     <text x="18" y="15" class="language">Shell</text>
-    <text x="376" y="15" class="percent" text-anchor="end">2.49%</text>
-    <text x="18" y="35" class="muted">588.39 KiB · репо: 11</text>
+    <text x="376" y="15" class="percent" text-anchor="end">2.48%</text>
+    <text x="18" y="35" class="muted">589.29 KiB · репо: 11</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="8.9248" height="2" rx="1" fill="#89ddff"/>
+    <rect x="18" y="43" width="8.8622" height="2" rx="1" fill="#89ddff"/>
   </g>
   <g transform="translate(28 684)">
-    <title>CSS: 555,206 B; репозиториев: 4</title>
+    <title>CSS: 535,289 B; репозиториев: 4</title>
     <circle cx="5" cy="10" r="4" fill="#9d7cd8"/>
     <text x="18" y="15" class="language">CSS</text>
-    <text x="376" y="15" class="percent" text-anchor="end">2.30%</text>
-    <text x="18" y="35" class="muted">542.19 KiB · репо: 4</text>
+    <text x="376" y="15" class="percent" text-anchor="end">2.20%</text>
+    <text x="18" y="35" class="muted">522.74 KiB · репо: 4</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="8.2240" height="2" rx="1" fill="#9d7cd8"/>
+    <rect x="18" y="43" width="7.8614" height="2" rx="1" fill="#9d7cd8"/>
   </g>
   <g transform="translate(28 736)">
-    <title>PLpgSQL: 84,882 B; репозиториев: 1</title>
+    <title>PLpgSQL: 85,521 B; репозиториев: 1</title>
     <circle cx="5" cy="10" r="4" fill="#e0af68"/>
     <text x="18" y="15" class="language">PLpgSQL</text>
     <text x="376" y="15" class="percent" text-anchor="end">0.35%</text>
-    <text x="18" y="35" class="muted">82.89 KiB · репо: 1</text>
+    <text x="18" y="35" class="muted">83.52 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="1.2573" height="2" rx="1" fill="#e0af68"/>
+    <rect x="18" y="43" width="1.2560" height="2" rx="1" fill="#e0af68"/>
   </g>
   <g transform="translate(28 788)">
     <title>C++: 74,661 B; репозиториев: 1</title>
@@ -156,7 +156,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.31%</text>
     <text x="18" y="35" class="muted">72.91 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="1.1059" height="2" rx="1" fill="#60a5fa"/>
+    <rect x="18" y="43" width="1.0965" height="2" rx="1" fill="#60a5fa"/>
   </g>
   <g transform="translate(28 840)">
     <title>Swift: 58,858 B; репозиториев: 2</title>
@@ -165,7 +165,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.24%</text>
     <text x="18" y="35" class="muted">57.48 KiB · репо: 2</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.8718" height="2" rx="1" fill="#fb923c"/>
+    <rect x="18" y="43" width="0.8644" height="2" rx="1" fill="#fb923c"/>
   </g>
   <g transform="translate(436 320)">
     <title>Jinja: 53,767 B; репозиториев: 1</title>
@@ -174,7 +174,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.22%</text>
     <text x="18" y="35" class="muted">52.51 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.7964" height="2" rx="1" fill="#f7768e"/>
+    <rect x="18" y="43" width="0.7896" height="2" rx="1" fill="#f7768e"/>
   </g>
   <g transform="translate(436 372)">
     <title>Kotlin: 51,409 B; репозиториев: 1</title>
@@ -183,16 +183,16 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.21%</text>
     <text x="18" y="35" class="muted">50.20 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.7615" height="2" rx="1" fill="#c084fc"/>
+    <rect x="18" y="43" width="0.7550" height="2" rx="1" fill="#c084fc"/>
   </g>
   <g transform="translate(436 424)">
     <title>Dockerfile: 49,758 B; репозиториев: 9</title>
     <circle cx="5" cy="10" r="4" fill="#41a6b5"/>
     <text x="18" y="15" class="language">Dockerfile</text>
-    <text x="376" y="15" class="percent" text-anchor="end">0.21%</text>
+    <text x="376" y="15" class="percent" text-anchor="end">0.20%</text>
     <text x="18" y="35" class="muted">48.59 KiB · репо: 9</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.7370" height="2" rx="1" fill="#41a6b5"/>
+    <rect x="18" y="43" width="0.7308" height="2" rx="1" fill="#41a6b5"/>
   </g>
   <g transform="translate(436 476)">
     <title>CMake: 22,829 B; репозиториев: 1</title>
@@ -201,7 +201,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.09%</text>
     <text x="18" y="35" class="muted">22.29 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.3382" height="2" rx="1" fill="#86efac"/>
+    <rect x="18" y="43" width="0.3353" height="2" rx="1" fill="#86efac"/>
   </g>
   <g transform="translate(436 528)">
     <title>Ruby: 11,331 B; репозиториев: 2</title>
@@ -210,7 +210,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.05%</text>
     <text x="18" y="35" class="muted">11.07 KiB · репо: 2</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.1678" height="2" rx="1" fill="#f43f5e"/>
+    <rect x="18" y="43" width="0.1664" height="2" rx="1" fill="#f43f5e"/>
   </g>
   <g transform="translate(436 580)">
     <title>Inno Setup: 8,314 B; репозиториев: 1</title>
@@ -219,7 +219,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.03%</text>
     <text x="18" y="35" class="muted">8.12 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.1232" height="2" rx="1" fill="#bb9af7"/>
+    <rect x="18" y="43" width="0.1221" height="2" rx="1" fill="#bb9af7"/>
   </g>
   <g transform="translate(436 632)">
     <title>Makefile: 3,950 B; репозиториев: 3</title>
@@ -228,7 +228,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.02%</text>
     <text x="18" y="35" class="muted">3.86 KiB · репо: 3</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.0585" height="2" rx="1" fill="#c0caf5"/>
+    <rect x="18" y="43" width="0.0580" height="2" rx="1" fill="#c0caf5"/>
   </g>
   <g transform="translate(436 684)">
     <title>Lua: 3,169 B; репозиториев: 1</title>
@@ -237,7 +237,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.01%</text>
     <text x="18" y="35" class="muted">3.09 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.0469" height="2" rx="1" fill="#f7768e"/>
+    <rect x="18" y="43" width="0.0465" height="2" rx="1" fill="#f7768e"/>
   </g>
   <g transform="translate(436 736)">
     <title>C: 3,069 B; репозиториев: 1</title>
@@ -246,7 +246,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">0.01%</text>
     <text x="18" y="35" class="muted">3.00 KiB · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.0455" height="2" rx="1" fill="#a9b1d6"/>
+    <rect x="18" y="43" width="0.0451" height="2" rx="1" fill="#a9b1d6"/>
   </g>
   <g transform="translate(436 788)">
     <title>PowerShell: 885 B; репозиториев: 1</title>
@@ -255,7 +255,7 @@
     <text x="376" y="15" class="percent" text-anchor="end">&lt;0.01%</text>
     <text x="18" y="35" class="muted">885 B · репо: 1</text>
     <rect x="18" y="43" width="358" height="2" rx="1" fill="#30374e"/>
-    <rect x="18" y="43" width="0.0131" height="2" rx="1" fill="#e0af68"/>
+    <rect x="18" y="43" width="0.0130" height="2" rx="1" fill="#e0af68"/>
   </g>
   <g transform="translate(436 840)">
     <title>Objective-C: 38 B; репозиториев: 1</title>
