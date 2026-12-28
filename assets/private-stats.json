@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:17:48+00:00",
+  "generated_at": "2026-12-28T11:31:22+00:00",
   "total": 14,
   "archived": 5,
   "forks": 0,
@@ -8,7 +8,7 @@
   "coverage_verified": false,
   "languages": {
     "Go": {
-      "bytes": 11032787,
+      "bytes": 10995964,
       "repositories": 6
     },
     "Python": {
@@ -24,7 +24,7 @@
       "repositories": 9
     },
     "HTML": {
-      "bytes": 1437701,
+      "bytes": 1438562,
       "repositories": 8
     },
     "Dart": {
@@ -32,7 +32,7 @@
       "repositories": 1
     },
     "Shell": {
-      "bytes": 603435,
+      "bytes": 603096,
       "repositories": 11
     },
     "CSS": {
@@ -60,7 +60,7 @@
       "repositories": 1
     },
     "Dockerfile": {
-      "bytes": 49965,
+      "bytes": 49658,
       "repositories": 9
     },
     "CMake": {
@@ -76,8 +76,8 @@
       "repositories": 1
     },
     "Makefile": {
-      "bytes": 3950,
-      "repositories": 3
+      "bytes": 3792,
+      "repositories": 2
     },
     "Lua": {
       "bytes": 3169,
